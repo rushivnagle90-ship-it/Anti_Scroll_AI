@@ -1,0 +1,66 @@
+cat > .gitignore << 'EOF'
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.atom/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+android/key.properties
+android/.idea/
+android/captures/
+*.jks
+*.keystore
+**/GeneratedPluginRegistrant.java
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Runner/GeneratedPluginRegistrant.*
+ios/*.mode1v3
+ios/*.mode2v3
+ios/*.pbxuser
+ios/*.perspectivev3
+**/DerivedData/
+macos/Flutter/ephemeral/
+macos/Pods/
+
+# Web / Windows / Linux desktop
+web/.dart_tool/
+windows/flutter/ephemeral/
+linux/flutter/ephemeral/
+
+# Secrets
+.env
+.env.*
+*.g.dart.bak
+EOF
